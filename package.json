@@ -1,0 +1,29 @@
+{
+  "name": "ukc-oneclick-upkk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Uptime Kuma one-click launcher, deployed with Prisma Composer",
+  "scripts": {
+    "build": "node scripts/build-dist.mjs"
+  },
+  "engines": {
+    "node": ">=20.4.0"
+  },
+  "dependencies": {
+    "@prisma/composer": "0.40.0",
+    "@prisma/composer-prisma-cloud": "0.40.0",
+    "@prisma/orm-postgres": "8.0.0-rc.25",
+    "effect": "4.1.4",
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "prisma": "8.0.0-rc.35"
+  },
+  "overrides": {
+    "effect": "4.1.4",
+    "@effect/platform-bun": "4.1.4",
+    "@effect/platform-node": "4.1.4",
+    "@effect/platform-node-shared": "4.1.4"
+  }
+}
